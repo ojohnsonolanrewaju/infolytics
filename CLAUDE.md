@@ -8,7 +8,7 @@
 
 ## Project Context
 
-Infolytics Tech Hub Limited is a Nigerian-registered technology company founded by an independent technology consultant. Do not add any founder name, employer, university or personal bio to the site.Sc. International Information Systems at FAU Erlangen-Nürnberg. The company is a side business focused on SME digitalisation in Africa.
+Infolytics Tech Hub Limited is a Nigerian-registered technology company founded by an independent technology consultant. Do not add any founder name, employer, university or personal bio to the site. The company is a side business focused on SME digitalisation in Africa.
 
 The flagship product is **BizLedgr** — a Google Sheets + AppSheet sales and inventory management system for African trading SMEs. The first live client is an anonymised liquor distributor in Lagos, Nigeria (never name the client publicly).
 
@@ -21,14 +21,12 @@ The website is the company's public face — used to acquire new SME clients in 
 ```
 infolytics/
 ├── index.html          ← Main page (already built — see below)
-├── css/
-│   └── style.css       ← All styles (already built)
-├── js/
-│   └── main.js         ← All JavaScript (already built)
+├── style.css           ← All styles (already built)
+├── main.js             ← All JavaScript (already built)
 ├── assets/
 │   ├── images/         ← Screenshots, OG image (to be added)
 │   └── favicon/        ← Favicon files (to be generated)
-└── CLAUDE_SPEC.md      ← This file
+└── CLAUDE.md           ← This file
 ```
 
 **What exists:** `index.html`, `css/style.css`, `js/main.js` are fully built and working. Claude Code reads these files as the starting point — do NOT rebuild from scratch.
