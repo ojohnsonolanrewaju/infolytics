@@ -8,9 +8,9 @@
 
 ## Project Context
 
-Infolytics Tech Hub Limited is a Nigerian-registered technology company founded by **Olumide Johnson** — Senior SAP Analytics Consultant at Deloitte Consulting GmbH (Munich), enrolled in M.Sc. International Information Systems at FAU Erlangen-Nürnberg. The company is a side business focused on SME digitalisation in Africa.
+Infolytics Tech Hub Limited is a Nigerian-registered technology company founded by an independent technology consultant. Do not add any founder name, employer, university or personal bio to the site.Sc. International Information Systems at FAU Erlangen-Nürnberg. The company is a side business focused on SME digitalisation in Africa.
 
-The flagship product is **BizLedgr** — a Google Sheets + AppSheet sales and inventory management system for African trading SMEs. The first live client is **Big Mike Options**, an International Breweries liquor distributor in Lagos, Nigeria.
+The flagship product is **BizLedgr** — a Google Sheets + AppSheet sales and inventory management system for African trading SMEs. The first live client is an anonymised liquor distributor in Lagos, Nigeria (never name the client publicly).
 
 The website is the company's public face — used to acquire new SME clients in Lagos, demonstrate credibility, and showcase BizLedgr.
 
@@ -68,9 +68,9 @@ The `index.html` already has these sections in order:
 5. **Services** — 3 service cards on dark background
 6. **How it works** — 4-step process with connecting line
 7. **Product (BizLedgr)** — dark screen mock + feature list
-8. **Case Study** — Big Mike Options (anonymised as "International Breweries Distributor")
+8. **Case Study** — Anonymised live client (shown as "International Breweries Distributor")
 9. **Pricing** — 3-tier pricing cards (₦ naira)
-10. **Contact** — WhatsApp/Email/LinkedIn + contact form
+10. **Contact** — WhatsApp + contact form (no personal email or LinkedIn)
 11. **Footer** — logo, copyright, links
 
 ---
@@ -226,18 +226,13 @@ Run these improvements on `index.html`:
   "@type": "LocalBusiness",
   "name": "Infolytics Tech Hub Limited",
   "description": "Business digitalisation and analytics for African SMEs",
-  "telephone": "+2347066691211",
-  "email": "ojohnsonolanrewaju@gmail.com",
+  "telephone": "+234XXXXXXXXXX",
   "address": {
     "@type": "PostalAddress",
     "addressCountry": "NG",
     "addressLocality": "Lagos"
   },
-  "url": "https://ojohnsonolanrewaju.github.io",
-  "sameAs": [
-    "https://www.linkedin.com/in/olumidejohnsono/",
-    "https://ojohnsonolanrewaju.github.io/"
-  ]
+  "url": "https://[GITHUB-USERNAME].github.io"
 }
 </script>
 ```
@@ -303,8 +298,8 @@ Currently wired to Formspree. To update the endpoint:
 5. **Mobile-first responsive** — test all changes at 375px, 768px, and 1200px widths.
 6. **GitHub Pages compatible** — no server-side code, no `.htaccess` rewrites, no node.js.
 7. **Nigerian Naira (₦)** — all pricing stays in ₦. Do not add USD.
-8. **Contact details** — phone: +2347066691211, email: ojohnsonolanrewaju@gmail.com. Do not change these without instruction.
-9. **Client name** — Big Mike Options is referenced in the hero card only. The case study section uses "International Breweries Distributor, Lagos" (anonymised). Maintain this distinction.
+8. **Contact details** — the only public contact is the WhatsApp link already in index.html; do not add personal email, LinkedIn or GitHub links. Do not change these without instruction.
+9. **Client name** — never name the client anywhere on the public site; use "Live client — Lagos".
 10. **Accessibility** — all form inputs must have associated `<label>` elements (already done). All external links must have `rel="noopener"`. Images must have `alt` attributes.
 
 ---
@@ -316,19 +311,19 @@ Currently wired to Formspree. To update the endpoint:
 git init
 git add .
 git commit -m "Initial Infolytics website"
-git remote add origin https://github.com/ojohnsonolanrewaju/infolytics.git
+git remote add origin https://github.com/[GITHUB-USERNAME]/infolytics.git
 git push -u origin main
 # Then enable Pages in repo Settings
 
-# Option B — Add to existing ojohnsonolanrewaju.github.io repo
+# Option B — Add to existing [GITHUB-USERNAME].github.io repo
 # Copy files into the repo, commit, and push
 # The existing README.md becomes index.md — rename if needed
 ```
 
 **Live URL after deployment:**
-`https://ojohnsonolanrewaju.github.io` (if using the main GitHub Pages repo)  
+`https://[GITHUB-USERNAME].github.io` (if using the main GitHub Pages repo)  
 or  
-`https://ojohnsonolanrewaju.github.io/infolytics` (if using a sub-repo)
+`https://[GITHUB-USERNAME].github.io/infolytics` (if using a sub-repo)
 
 ---
 
@@ -345,4 +340,4 @@ or
 
 *End of Infolytics Website Spec v1.0*  
 *Prepared for: Infolytics Tech Hub Limited*  
-*Contact: +2347066691211 · ojohnsonolanrewaju@gmail.com*
+*Contact: via the website WhatsApp link*
