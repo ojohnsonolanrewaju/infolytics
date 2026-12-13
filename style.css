@@ -26,8 +26,8 @@
   --radius:     12px;
   --radius-lg:  20px;
   --radius-xl:  28px;
-  --font-head:  'Syne', sans-serif;
-  --font-body:  'DM Sans', sans-serif;
+  --font-head:  Aptos, 'Aptos Display', 'Segoe UI', sans-serif;
+  --font-body:  Aptos, 'Segoe UI', sans-serif;
   --transition: 0.2s ease;
 }
 

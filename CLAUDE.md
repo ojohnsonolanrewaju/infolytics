@@ -48,8 +48,8 @@ infolytics/
 ```
 
 **Fonts:**
-- Headings: `Syne` (Google Fonts) — weight 800
-- Body: `DM Sans` (Google Fonts) — weights 300, 400, 500
+- Headings: `Aptos` (always — user preference)
+- Body: `Aptos` (always — user preference)
 
 **DO NOT use:** Inter, Roboto, Arial, system fonts, purple gradients on white
 
